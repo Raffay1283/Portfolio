@@ -1,0 +1,45 @@
+# --- Original video exports (huge; only the compressed copies in assets/videos are used) ---
+/*.mp4
+/*.mov
+/*.avi
+/*.mkv
+/originals/
+/raw/
+
+# --- Design source files (keep these out of the repo, they're large) ---
+*.psd
+*.ai
+*.fig
+*.indd
+*.prproj
+*.aep
+*.xd
+*.sketch
+
+# --- Local tools and previews ---
+.claude/
+.vercel/
+node_modules/
+.cache/
+dist/
+
+# --- Secrets ---
+.env
+.env.*
+*.pem
+
+# --- Logs and temp files ---
+*.log
+npm-debug.log*
+*.tmp
+*.bak
+~$*
+
+# --- OS and editor clutter ---
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+.vscode/
+.idea/
+*.swp

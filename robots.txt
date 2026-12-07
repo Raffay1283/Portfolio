@@ -1,0 +1,5 @@
+# Everyone, including AI assistants (GPTBot, ClaudeBot, PerplexityBot, Google-Extended), may read this site.
+User-agent: *
+Allow: /
+
+Sitemap: https://raffays-portfolio.vercel.app/sitemap.xml
