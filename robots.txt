@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://raffays-portfolio.vercel.app/sitemap.xml
+Sitemap: https://raffays-website.vercel.app/sitemap.xml
